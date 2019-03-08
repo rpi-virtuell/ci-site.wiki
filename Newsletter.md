@@ -5,3 +5,4 @@
 
 **todo**: 
 Script für Sortierung nach Jahreszahlen
+Interimslösung: sortierung nach menu_order
