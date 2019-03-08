@@ -1,4 +1,8 @@
-# Dokumentation
+# Post Types
+  + [Newsletter]
+
+
+# Allgemeine Dokumentation
 
 * [Wordpress Handbuch](https://www.keywordmonitor.de/wordpress-tutorial/)
 * [Customizr Parent Theme](https://docs.presscustomizr.com/)
