@@ -3,5 +3,5 @@
 - Archive ->Toolet Wordpressarchive > CI Newsletter
 - Rechte Widgetbar: ->Toolet Views -> Newsletterlist
 
-@todo: 
+**todo: **
 Script für Sortierung nach Jahreszahlen
