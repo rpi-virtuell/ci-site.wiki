@@ -1,0 +1,4 @@
+## Post-Type Newsletter
+- Layout: - >Toolet Layouts -> Layout for CI Newsletter
+- Archive ->Toolet Wordpressarchive > CI Newsletter
+- Rechte Widgetbar: ->Toolet Views -> Newsletterlist
