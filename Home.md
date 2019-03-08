@@ -1,5 +1,5 @@
 # Post Types
-  + [Newsletter]
+  + [Newsletter](./Newsletter)
 
 
 # Allgemeine Dokumentation
